@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+html,
+body{
+    width: 100%;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header{
+    width: 100%;
+    height: 15%;
+    background-color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__brand-title{
+    font-size: 2em;
+    color: #d03a9b;
+    font-weight: 700;
+}
+
+.header__menu{
+    display: flex;
+    gap: 10px;
+}
+
+.header__menu-link{
+    color: black;
+}
+
+.header__menu-link.active{
+    color: #ff46be;
+}
+
+.header__menu-link:hover{
+    color: #d22a97;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elo</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="./index.html" class="header__brand">
+            <span class="header__brand-title">elo.</span>
+        </a>
+
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li class="header__menu-item">
+                    <a href="" class="header__menu-link"> Início </a>
+                </li>
+                <li class="header__menu-item">
+                    <a href="" class="header__menu-link"> Serviço </a>
+                </li>
+                <li class="header__menu-item">
+                    <a href="" class="header__menu-link active"> Contato </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="register-page">
+        <section class="register-card">
+            <header class="register-card__header">
+                <h1 class="register-card__title">Fale conosco</h1>
+                <p class="register-card__subtitle">Envie sua mensagem e tire suas dúvidas sobre nossos serviços</p>
+            </header>
+
+            <form action="register-form" action="/cadastro" method="post">
+                <div class="register-form__group register-form__group--full">
+                    <label for="nome" class="register-form__label">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" class="register-form__input"
+                        placeholder="Como você se chama?" required />
+                </div>
+
+                <div class="register-form__group register-form__group--full">
+                    <label for="email" class="register-form__label">E-mail</label>
+                    <input type="email" id="email" name="email" class="register-form__input"
+                        placeholder="você@empresa.com.br" required />
+                </div>
+
+                <div class="register-form__group">
+                    <label for="servico" class="register-form__label">Serviço</label>
+                    <select id="servico" name="servico" class="register-form__input">
+                        <option value="">Selecione...</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="MG">Minas Gerais</option>
+                    </select>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+
+    </footer>
+</body>
+
+</html>
