@@ -7,6 +7,8 @@
     <title>elo</title>
 
     <link rel="stylesheet" href="./css/styles.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 
 <body>
@@ -31,13 +33,13 @@
     </header>
 
     <main class="register-page">
+        <div class="risquinho"></div>
+        <header class="register-card__header">
+            <h1 class="register-card__title">Fale conosco</h1>
+            <p class="register-card__subtitle">Envie sua mensagem e tire suas dúvidas sobre nossos serviços.</p>
+        </header>
         <section class="register-card">
-            <header class="register-card__header">
-                <h1 class="register-card__title">Fale conosco</h1>
-                <p class="register-card__subtitle">Envie sua mensagem e tire suas dúvidas sobre nossos serviços</p>
-            </header>
-
-            <form action="register-form" action="/cadastro" method="post">
+            <form class="form" action="register-form" action="/cadastro" method="post">
                 <div class="register-form__group register-form__group--full">
                     <label for="nome" class="register-form__label">Nome Completo</label>
                     <input type="text" id="nome" name="nome" class="register-form__input"
@@ -51,20 +53,32 @@
                 </div>
 
                 <div class="register-form__group">
-                    <label for="servico" class="register-form__label">Serviço</label>
+                    <label for="servico" class="register-form__label">Serviço de interesse</label>
                     <select id="servico" name="servico" class="register-form__input">
                         <option value="">Selecione...</option>
-                        <option value="SP">São Paulo</option>
-                        <option value="RJ">Rio de Janeiro</option>
-                        <option value="MG">Minas Gerais</option>
+                        <option value="Fisio">Fisioterapia</option>
+                        <option value="Nutri">Nutrução</option>
+                        <option value="Odonto">Odontologia</option>
                     </select>
+                </div>
+
+                <div class="register-form__group">
+                    <label for="ovservações">Mensagem</label>
+                    <textarea name="obsrvacoes" id="obsrvacoes" rows="4"
+                        placeholder="Conte um pouco sobre o que você precisa..." class="register-form__input">
+                </textarea>
+                </div>
+
+                <div class="register-form__actions register-form__group--full">
+                    <button type="submit" class="btn btn--primary"> Enviar Mensagem <i class="fa-solid fa-arrow-right-long"></i></button>
                 </div>
             </form>
         </section>
     </main>
 
-    <footer>
-
+    <footer class="footer">
+        <div class="footer__privacy-left">2026 elo. Todos os direitos preservados.</div>
+        <div class="footer__privacy-right">Política de privacidade.</div>
     </footer>
 </body>
 
