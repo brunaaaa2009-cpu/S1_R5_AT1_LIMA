@@ -19,7 +19,18 @@ body{
     padding: 20px;
     display: flex;
     justify-content: space-between;
+    padding-left: 100px;
+    padding-right: 100px;
     align-items: center;
+}
+
+.risquinho1{
+    position: absolute;
+    right: 131px;
+    top: 48px;
+    height: 2px;
+    width: 24px;
+    background-color: #b4056e;
 }
 
 .header__brand-title{
@@ -30,7 +41,7 @@ body{
 
 .header__menu{
     display: flex;
-    gap: 10px;
+    gap: 35px;
 }
 
 .header__menu-link{
@@ -38,14 +49,14 @@ body{
 }
 
 .header__menu-link.active{
-    color: #ff46be;
+    color: #b4056e;
 }
 
 .header__menu-link:hover{
     color: #d22a97;
 }
 
-.risquinho{
+.risquinho2{
     position: absolute;
     top: 102px;
     height: 5px;
@@ -69,7 +80,8 @@ body{
 main{
     height: 100%;
     width: 100%;
-    background-color: #ffedf9;
+    background: #FFF;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(255, 227, 240, 1) 100%);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -122,8 +134,10 @@ main{
     width: 100%;
     background-color: #fff;
     padding: 20px;
+    padding-left: 120px;
+    padding-right: 120px;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
 }
 
